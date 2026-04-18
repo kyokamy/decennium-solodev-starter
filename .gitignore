@@ -1,0 +1,65 @@
+# ── Node / pnpm / yarn ───────────────────────────────────────────
+node_modules/
+.pnpm-store/
+.yarn/cache/
+.yarn/install-state.gz
+.pnp.*
+*.tsbuildinfo
+.next/
+out/
+dist/
+build/
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── Rust / Go ────────────────────────────────────────────────────
+target/
+*.rs.bk
+bin/
+pkg/
+
+# ── Editor / OS ──────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment & secrets ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ── Claude Code (machine-local) ──────────────────────────────────
+.claude/settings.local.json
+.claude/.local/
+
+# ── BMAD output (you may want to commit this — see below) ────────
+# By default, _bmad-output/ IS committed: it contains your project's
+# brief, PRD, architecture, ADRs, epics, stories. That's the audit
+# trail of why your project is what it is.
+#
+# If you want to keep planning private, uncomment:
+# _bmad-output/
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

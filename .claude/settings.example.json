@@ -1,0 +1,42 @@
+{
+  "$schema": "https://claude.com/claude-code/schema/settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install)",
+      "Bash(pnpm test)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm typecheck)",
+      "Bash(pnpm lint)",
+      "Bash(pnpm build)",
+      "Bash(pnpm dev)",
+
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git checkout -b *)",
+
+      "Read(./**)",
+      "Glob(./**)",
+      "Grep(./**)"
+    ],
+    "deny": [
+      "Bash(rm -rf*)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git rebase*)",
+      "Bash(npm publish*)",
+      "Bash(pnpm publish*)"
+    ]
+  },
+
+  "_comment": [
+    "Copy this file to settings.local.json (gitignored).",
+    "settings.local.json is YOUR machine's permissions. Don't commit it.",
+    "Adapt the allow/deny lists to your stack:",
+    "  - Replace pnpm with npm/yarn if needed",
+    "  - Add commands you run often (e.g. pytest, cargo test, go test)",
+    "  - Keep destructive ops in the deny list — Claude will ask each time"
+  ]
+}
